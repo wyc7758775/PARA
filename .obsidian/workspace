@@ -1,0 +1,153 @@
+{
+  "main": {
+    "id": "ca24f1425857df5b",
+    "type": "split",
+    "children": [
+      {
+        "id": "6a93e2fe247d2a56",
+        "type": "leaf",
+        "state": {
+          "type": "memos_view",
+          "state": {}
+        }
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "550980a0224f00f9",
+    "type": "split",
+    "children": [
+      {
+        "id": "2a0c82ea288d9b37",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7fb3c87c360c42f7",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {}
+            }
+          },
+          {
+            "id": "c7de2807012f596d",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "tag:#闪念胶囊",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              }
+            }
+          },
+          {
+            "id": "142fcf17fe478b6a",
+            "type": "leaf",
+            "state": {
+              "type": "starred",
+              "state": {}
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "08c8bc084c33ef9c",
+    "type": "split",
+    "children": [
+      {
+        "id": "9f23b943ca6db615",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "204038534bc3f554",
+            "type": "leaf",
+            "state": {
+              "type": "calendar",
+              "state": {}
+            }
+          },
+          {
+            "id": "4f0975a23b9f6529",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              }
+            }
+          },
+          {
+            "id": "f91976c3abab34d1",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              }
+            }
+          },
+          {
+            "id": "4e4a44c8544121eb",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true
+              }
+            }
+          },
+          {
+            "id": "5eb79656c3711270",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {}
+            }
+          },
+          {
+            "id": "809990c6ba6199bc",
+            "type": "leaf",
+            "state": {
+              "type": "todo",
+              "state": {}
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "active": "6a93e2fe247d2a56",
+  "lastOpenFiles": [
+    "Day Planners/2022-04-01_周五.md",
+    "Day Planners/2022-03-14_周一.md",
+    "Day Planners/2022-03-08_周二.md",
+    "100-Project/真正的程序员的笔记软件.md",
+    "100-Project/原型链.md",
+    "100-Project/隐式转化问题.md",
+    "100-Project/数组API.md",
+    "100-Project/手写实现trim.md",
+    "Day Planners/2022-10-15_周六.md",
+    "300-Resource/TCP.md"
+  ]
+}

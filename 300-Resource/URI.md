@@ -1,0 +1,1 @@
+[统一资源标志符](https://link.juejin.cn/?target=https%3A%2F%2Fzh.wikipedia.org%2Fwiki%2F%25E7%25BB%259F%25E4%25B8%2580%25E8%25B5%2584%25E6%25BA%2590%25E6%25A0%2587%25E5%25BF%2597%25E7%25AC%25A6 "https://zh.wikipedia.org/wiki/%E7%BB%9F%E4%B8%80%E8%B5%84%E6%BA%90%E6%A0%87%E5%BF%97%E7%AC%A6")（`Uniform Resource Identifier`，缩写：`URI`）

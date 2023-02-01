@@ -1,0 +1,156 @@
+{
+  "workspaces": {
+    "间歇式日志": {
+      "main": {
+        "id": "ca24f1425857df5b",
+        "type": "split",
+        "children": [
+          {
+            "id": "ec14a104320311df",
+            "type": "split",
+            "children": [
+              {
+                "id": "8fc3679ac22a5dcd",
+                "type": "leaf",
+                "dimension": 66.34335596508244,
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "这就是生活/2022-01-05_周三.md",
+                    "mode": "preview"
+                  }
+                }
+              },
+              {
+                "id": "e8d119fd39bf1869",
+                "type": "leaf",
+                "dimension": 33.656644034917555,
+                "state": {
+                  "type": "kanban",
+                  "state": {
+                    "file": "工作任务.md"
+                  }
+                }
+              }
+            ],
+            "direction": "horizontal"
+          }
+        ],
+        "direction": "vertical"
+      },
+      "left": {
+        "id": "2b9cdd016287f379",
+        "type": "split",
+        "children": [
+          {
+            "id": "4abbdde2e0a8481b",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "e4e55faee608c4e9",
+                "type": "leaf",
+                "state": {
+                  "type": "file-explorer",
+                  "state": {}
+                }
+              },
+              {
+                "id": "d376eb31f1eab870",
+                "type": "leaf",
+                "state": {
+                  "type": "search",
+                  "state": {
+                    "query": "tag:#每日任务",
+                    "matchingCase": true,
+                    "explainSearch": false,
+                    "collapseAll": true,
+                    "extraContext": false,
+                    "sortOrder": "alphabetical"
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "direction": "horizontal",
+        "width": 303
+      },
+      "right": {
+        "id": "8f24d52f0d34247c",
+        "type": "split",
+        "children": [
+          {
+            "id": "8751cf0e68ec6a61",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "2795b9a193c0deb7",
+                "type": "leaf",
+                "state": {
+                  "type": "backlink",
+                  "state": {
+                    "file": "这就是生活/2022-01-05_周三.md",
+                    "collapseAll": false,
+                    "extraContext": false,
+                    "sortOrder": "alphabetical",
+                    "showSearch": false,
+                    "searchQuery": "",
+                    "backlinkCollapsed": false,
+                    "unlinkedCollapsed": false
+                  }
+                }
+              },
+              {
+                "id": "cdddc295874e6923",
+                "type": "leaf",
+                "state": {
+                  "type": "outline",
+                  "state": {
+                    "file": "这就是生活/2022-01-05_周三.md"
+                  }
+                }
+              },
+              {
+                "id": "e682c18086e6b6a6",
+                "type": "leaf",
+                "state": {
+                  "type": "outgoing-link",
+                  "state": {
+                    "file": "这就是生活/2022-01-05_周三.md",
+                    "linksCollapsed": false,
+                    "unlinkedCollapsed": true
+                  }
+                }
+              },
+              {
+                "id": "c7f7967c3d7b64e8",
+                "type": "leaf",
+                "state": {
+                  "type": "tag",
+                  "state": {
+                    "sortOrder": "frequency",
+                    "useHierarchy": true
+                  }
+                }
+              },
+              {
+                "id": "4687ad4bbcd72fb0",
+                "type": "leaf",
+                "state": {
+                  "type": "calendar",
+                  "state": {}
+                }
+              }
+            ],
+            "currentTab": 4
+          }
+        ],
+        "direction": "horizontal",
+        "width": 324,
+        "collapsed": true
+      },
+      "active": "8fc3679ac22a5dcd"
+    }
+  },
+  "active": "间歇式日志"
+}

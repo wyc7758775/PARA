@@ -1,0 +1,7 @@
+{
+	"nodes":[
+		{"id":"0520bf7b3f8f3f60","x":-149,"y":-368,"width":197,"height":65,"color":"2","type":"text","text":"构建业务组件库全解"},
+		{"id":"ad974e0686bb2567","x":-175,"y":-257,"width":250,"height":60,"type":"text","text":""}
+	],
+	"edges":[]
+}

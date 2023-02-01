@@ -1,0 +1,27 @@
+{
+  "command_timeout": 15,
+  "templates_folder": "wyc-config/tp.templates",
+  "templates_pairs": [
+    [
+      "",
+      ""
+    ]
+  ],
+  "trigger_on_file_creation": true,
+  "auto_jump_to_cursor": true,
+  "enable_system_commands": true,
+  "shell_path": "",
+  "user_scripts_folder": "",
+  "enable_folder_templates": true,
+  "folder_templates": [
+    {
+      "folder": "",
+      "template": ""
+    }
+  ],
+  "syntax_highlighting": true,
+  "enabled_templates_hotkeys": [
+    "wyc-config/tp.templates/tp.Indox.md"
+  ],
+  "startup_templates": []
+}

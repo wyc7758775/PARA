@@ -1,0 +1,73 @@
+{
+  "main": {
+    "id": "d39ca7d48c19e642",
+    "type": "split",
+    "children": [
+      {
+        "id": "cc9e3e3c3adb140e",
+        "type": "leaf",
+        "state": {
+          "type": "empty",
+          "state": {}
+        }
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "99eb17ccc6ef2e2b",
+    "type": "mobile-drawer",
+    "children": [
+      {
+        "id": "49c231a5d89acc16",
+        "type": "leaf",
+        "state": {
+          "type": "file-explorer",
+          "state": {}
+        }
+      },
+      {
+        "id": "ce884296edf95600",
+        "type": "leaf",
+        "state": {
+          "type": "search",
+          "state": {
+            "query": "",
+            "matchingCase": false,
+            "explainSearch": false,
+            "collapseAll": false,
+            "extraContext": false,
+            "sortOrder": "alphabetical"
+          }
+        }
+      }
+    ]
+  },
+  "right": {
+    "id": "884d1b692b10d98f",
+    "type": "mobile-drawer",
+    "children": [
+      {
+        "id": "29bc850afa4a50be",
+        "type": "leaf",
+        "state": {
+          "type": "backlink",
+          "state": {
+            "collapseAll": false,
+            "extraContext": false,
+            "sortOrder": "alphabetical",
+            "showSearch": false,
+            "searchQuery": "",
+            "backlinkCollapsed": false,
+            "unlinkedCollapsed": true
+          }
+        }
+      }
+    ],
+    "currentTab": 0
+  },
+  "active": "cc9e3e3c3adb140e",
+  "lastOpenFiles": [
+    "对象的继承.md"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "defaultViewMode": "preview",
+  "vimMode": true,
+  "promptDelete": false,
+  "foldIndent": true,
+  "foldHeading": true,
+  "showFrontmatter": true,
+  "alwaysUpdateLinks": true,
+  "fileSortOrder": "alphabetical",
+  "legacyEditor": false,
+  "readableLineLength": true,
+  "strictLineBreaks": false,
+  "showLineNumber": false,
+  "lineWrap": true,
+  "rightToLeft": false,
+  "spellcheck": false,
+  "autoPairBrackets": true,
+  "attachmentFolderPath": "Attachment",
+  "newFileLocation": "folder",
+  "newFileFolderPath": "@Inbox📌",
+  "communityPluginSortOrder": "download",
+  "pdfExportSettings": {
+    "pageSize": "Letter",
+    "landscape": false,
+    "margin": "0",
+    "downscalePercent": 100
+  },
+  "communityThemeSortOrder": "download",
+  "livePreview": false,
+  "showInlineTitle": true
+}
