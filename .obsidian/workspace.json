@@ -23,6 +23,16 @@
             "id": "6a5622752609459e",
             "type": "leaf",
             "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Excalidraw/Flag进度条.excalidraw.md"
+              }
+            }
+          },
+          {
+            "id": "89bd199b360c6dd4",
+            "type": "leaf",
+            "state": {
               "type": "markdown",
               "state": {
                 "file": "@Inbox📌/组件库-项目启动.md",
@@ -33,7 +43,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -168,6 +178,7 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+      "obsidian-focus-mode:Toggle Focus Mode (Shift + Click to show active pane only)": false,
       "daily-notes:打开/创建今天的日记": false,
       "switcher:打开快速切换": true,
       "graph:查看关系图谱": false,
@@ -176,22 +187,21 @@
       "workspaces:管理工作区布局": true,
       "canvas:Create new canvas": false,
       "templates:插入模板": true,
-      "obsidian-excalidraw-plugin:新建 Excalidraw 绘图": false,
-      "templater-obsidian:Templater": false,
-      "obsidian-focus-mode:Toggle Focus Mode (Shift + Click to show active pane only)": false
+      "templater-obsidian:Templater": true,
+      "obsidian-excalidraw-plugin:新建 Excalidraw 绘图": false
     }
   },
-  "active": "6a5622752609459e",
+  "active": "89bd199b360c6dd4",
   "lastOpenFiles": [
     "@Inbox📌/2023年行动纲领.md",
     "@Inbox📌/组件库-项目启动.md",
-    "A-All Artitle.md",
-    "@Inbox📌/技术写作指南感悟.md",
-    "C-程序员人生.md",
-    "B-小野视频学习记录.md",
     "Excalidraw/Flag进度条.excalidraw.md",
-    "Day Planners/2023-02-02_周四.md",
     "Day Planners/2023-02-01_周三.md",
-    "@Inbox📌/webpack4.0+.md"
+    "Day Planners/2023-02-02_周四.md",
+    "A-All Artitle.md",
+    "@Inbox📌/webpack4.0+.md",
+    "@Inbox📌/generator和iterator.md",
+    "200-Area/笔记学习记录方法.md",
+    "200-Area/Obsidian.md"
   ]
 }
