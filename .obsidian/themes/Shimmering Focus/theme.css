@@ -1,6 +1,6 @@
 /* ───────────────────────────────────────────────────
 /* SHIMMERING FOCUS by @pseudometa
-Version 3.301
+Version 3.303
 Source CSS: https://github.com/chrisgrieser/shimmering-focus/blob/main/source.css
 MIT License
 ──────────────────────────────────────────────────── */
@@ -237,14 +237,14 @@ settings:
   -
    id: metadata-settings
    title: 📊 Metadata
-   description: "Key Abbreviation, Visibility"
+   description: "Metadata Button, Key Abbreviation, Visibility"
    type: heading
    level: 1
    collapsed: true
   -
    id: no-floating-metadata
    title: Permanently show the Metadata Block (Reading Mode)
-   description: 'By default, the metadata block in this theme only becomes visible upon clicking and holding the "M" in the top right.'
+   description: 'By default, the metadata block in this theme only becomes visible upon clicking and holding the "M" in the top right. (Note that you need to enable "Editor -> Display -> Show Frontmatter" in the Obsidian Settings for the Metadata to show at all)'
    type: class-toggle
    default: false
   -

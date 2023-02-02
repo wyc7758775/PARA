@@ -1,8 +1,9 @@
 {
   "baseFontSize": 15,
   "translucency": false,
-  "cssTheme": "Border",
-  "theme": "system",
+  "cssTheme": "Atom",
+  "theme": "moonstone",
   "accentColor": "",
-  "nativeMenus": true
+  "nativeMenus": true,
+  "textFontFamily": "方正兰亭准黑简体,OPPOSans B"
 }
