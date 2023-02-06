@@ -18,22 +18,8 @@
               },
               "pinned": true
             }
-          },
-          {
-            "id": "bf2b116eea6069c4",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Day Planners/2023-02-03_周五.md",
-                "mode": "source",
-                "backlinks": true,
-                "source": true
-              }
-            }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -100,7 +86,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Day Planners/2023-02-03_周五.md"
+                "file": "@Inbox📌/2023年行动纲领.md"
               }
             }
           },
@@ -110,7 +96,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Day Planners/2023-02-03_周五.md",
+                "file": "@Inbox📌/2023年行动纲领.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -127,7 +113,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Day Planners/2023-02-03_周五.md",
+                "file": "@Inbox📌/2023年行动纲领.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -181,17 +167,17 @@
       "obsidian-focus-mode:Toggle Focus Mode (Shift + Click to show active pane only)": false
     }
   },
-  "active": "bf2b116eea6069c4",
+  "active": "adfba4481d497894",
   "lastOpenFiles": [
+    "@Inbox📌/组件库-项目启动.md",
     "@Inbox📌/2023年行动纲领.md",
+    "Excalidraw/Flag进度条.excalidraw.md",
+    "Day Planners/2023-02-04_周六.md",
+    "Day Planners/2023-02-03_周五.md",
     "Attachment/截屏2022-01-27 15.25.06.png",
     "Attachment/截屏2022-01-27 15.22.25.png",
     "Attachment/截屏2022-01-15 16.35.07.png",
     "Attachment/截屏2022-01-15 15.39.05.png",
-    "Attachment/截屏2022-01-15 12.47.49.png",
-    "Attachment/截屏2022-01-15 16.11.25.png",
-    "Attachment/截屏2022-01-15 14.25.53.png",
-    "Attachment/截屏2022-01-05 15.16.28.png",
-    "Attachment/732ABCB6-1B37-40DD-81DD-D2E381F858FD_1_102_o.jpeg"
+    "Attachment/截屏2022-01-15 12.47.49.png"
   ]
 }
