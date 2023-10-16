@@ -65,5 +65,13 @@
       "key": "M"
     }
   ],
-  "insert-template": []
+  "insert-template": [],
+  "templater-obsidian:wyc-config/tp.templates/tp.CurrentTime.md": [
+    {
+      "modifiers": [
+        "Alt"
+      ],
+      "key": "D"
+    }
+  ]
 }

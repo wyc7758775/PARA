@@ -8,7 +8,6 @@
   "obsidian-excalidraw-plugin",
   "dataview",
   "templater-obsidian",
-  "obsidian-focus-mode",
-  "obsidian-tasks-plugin",
-  "obsidian-kanban"
+  "obsidian-kanban",
+  "obsidian-icon-folder"
 ]

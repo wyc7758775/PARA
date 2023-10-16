@@ -1,0 +1,37 @@
+{
+  "settings": {
+    "migrated": 3,
+    "iconPacksPath": ".obsidian/icons",
+    "fontSize": 16,
+    "emojiStyle": "none",
+    "iconColor": null,
+    "recentlyUsedIcons": [
+      "LiLayoutTemplate",
+      "LiCalendarMinus",
+      "LiInbox",
+      "LiListChecks",
+      "LiShell"
+    ],
+    "recentlyUsedIconsSize": 5,
+    "rules": [],
+    "extraMargin": {
+      "top": 0,
+      "right": 4,
+      "bottom": 0,
+      "left": 0
+    },
+    "iconInTabsEnabled": false,
+    "iconsBackgroundCheckEnabled": false
+  },
+  "附件": {
+    "iconName": "FabAppStore",
+    "inheritanceIcon": "FabAngellist"
+  },
+  "所有文章.md": "LiFolderKey",
+  "0_临时存放": "LiBox",
+  "1_Loading.Task": "LiShell",
+  "2_Wait.Resource": "LiListChecks",
+  "3_Done.文章": "LiInbox",
+  "Day Planners": "LiCalendarMinus",
+  "wyc-config": "LiLayoutTemplate"
+}

@@ -1,6 +1,6 @@
 {
   "defaultViewMode": "preview",
-  "vimMode": true,
+  "vimMode": false,
   "promptDelete": false,
   "foldIndent": true,
   "foldHeading": true,
@@ -15,9 +15,9 @@
   "rightToLeft": false,
   "spellcheck": false,
   "autoPairBrackets": true,
-  "attachmentFolderPath": "Attachment",
+  "attachmentFolderPath": "附件/图片",
   "newFileLocation": "folder",
-  "newFileFolderPath": "@Inbox📌",
+  "newFileFolderPath": "Loading.Task",
   "communityPluginSortOrder": "download",
   "pdfExportSettings": {
     "pageSize": "Letter",
@@ -27,5 +27,5 @@
   },
   "communityThemeSortOrder": "download",
   "livePreview": false,
-  "showInlineTitle": true
+  "showInlineTitle": false
 }

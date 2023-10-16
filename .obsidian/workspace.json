@@ -4,19 +4,20 @@
     "type": "split",
     "children": [
       {
-        "id": "dca7b022c599ba8a",
+        "id": "4ec78f5e1299761f",
         "type": "tabs",
         "children": [
           {
-            "id": "adfba4481d497894",
+            "id": "d7a3aef79aa0f8ea",
             "type": "leaf",
-            "pinned": true,
             "state": {
-              "type": "kanban",
+              "type": "markdown",
               "state": {
-                "file": "@Inbox📌/2023年行动纲领.md"
-              },
-              "pinned": true
+                "file": "所有文章.md",
+                "mode": "preview",
+                "backlinks": true,
+                "source": true
+              }
             }
           }
         ]
@@ -48,7 +49,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "tag:#每日任务",
+                "query": "tag:#有什么趣事",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -64,12 +65,20 @@
               "type": "starred",
               "state": {}
             }
+          },
+          {
+            "id": "c5ebb7dbd13aa222",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {}
+            }
           }
         ]
       }
     ],
     "direction": "horizontal",
-    "width": 239.5
+    "width": 267.5
   },
   "right": {
     "id": "08c8bc084c33ef9c",
@@ -86,7 +95,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "@Inbox📌/2023年行动纲领.md"
+                "file": "所有文章.md"
               }
             }
           },
@@ -96,7 +105,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "@Inbox📌/2023年行动纲领.md",
+                "file": "所有文章.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -113,9 +122,29 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "@Inbox📌/2023年行动纲领.md",
+                "file": "所有文章.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
+              }
+            }
+          },
+          {
+            "id": "10dca5d7ee07d092",
+            "type": "leaf",
+            "state": {
+              "type": "file-properties",
+              "state": {
+                "file": "所有文章.md"
+              }
+            }
+          },
+          {
+            "id": "ec76488ad9462d0f",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency"
               }
             }
           }
@@ -149,35 +178,67 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
+    "width": 266.5,
     "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
       "daily-notes:打开/创建今天的日记": false,
+      "obsidian-excalidraw-plugin:新建绘图文件": false,
+      "canvas:新建白板": false,
       "switcher:打开快速切换": true,
       "graph:查看关系图谱": false,
       "command-palette:打开命令面板": true,
       "random-note:开始漫游笔记": false,
       "workspaces:管理工作区布局": true,
-      "canvas:Create new canvas": false,
       "templates:插入模板": true,
-      "obsidian-excalidraw-plugin:新建 Excalidraw 绘图": false,
-      "templater-obsidian:Templater": false,
-      "obsidian-focus-mode:Toggle Focus Mode (Shift + Click to show active pane only)": false
+      "templater-obsidian:Templater": false
     }
   },
-  "active": "adfba4481d497894",
+  "active": "7fb3c87c360c42f7",
   "lastOpenFiles": [
-    "@Inbox📌/组件库-项目启动.md",
-    "@Inbox📌/2023年行动纲领.md",
-    "Excalidraw/Flag进度条.excalidraw.md",
-    "Day Planners/2023-02-04_周六.md",
-    "Day Planners/2023-02-03_周五.md",
-    "Attachment/截屏2022-01-27 15.25.06.png",
-    "Attachment/截屏2022-01-27 15.22.25.png",
-    "Attachment/截屏2022-01-15 16.35.07.png",
-    "Attachment/截屏2022-01-15 15.39.05.png",
-    "Attachment/截屏2022-01-15 12.47.49.png"
+    "0_临时存放/2023年行动纲领.md",
+    "1_Loading.Task/组件库-项目启动.md",
+    "0_临时存放/LeetCode刷题有感.md",
+    "3_Done.文章/generator和iterator.md",
+    "3_Done.文章/parseInt.md",
+    "0_临时存放/webpack4.0+.md",
+    "0_临时存放/业务组件库设计方案.md",
+    "0_临时存放/转义符.md",
+    "0_临时存放/早睡习惯.md",
+    "0_临时存放/知乎.md",
+    "0_临时存放/网络面试题.md",
+    "附件/Excalidraw/Flag进度条.excalidraw.md",
+    "附件/图片/732ABCB6-1B37-40DD-81DD-D2E381F858FD_1_102_o.jpeg",
+    "附件/图片/48CF322B-5FE1-436C-B1A7-6C6957A8146D_1_105_c.jpeg",
+    "3_Done.文章/Vue2实现带阻尼效果的下拉刷新功能.md",
+    "0_每日存放/雪中悍刀行.md",
+    "3_Done.文章/立即执行函数.md",
+    "Day Planners/2022-01-06_周四.md",
+    "0_每日存放/未命名.md",
+    "1_Loading.Task/技术写作指南感悟.md",
+    "0_临时存放/手写deepClone.md",
+    "3_Done.文章/将exel文件内容写入js中.md",
+    "3_Done.文章/再次理解闭包.md",
+    "0_临时存放/个人简历.md",
+    "0_临时存放/Mermaid简单使用教程.md",
+    "所有文章.md",
+    "Day Planners/2023-10-15_周日.md",
+    "附件/Excalidraw/Drawing 2023-10-15 17.56.51.excalidraw.md",
+    "附件/图片/image.png",
+    "附件",
+    "附件/图片",
+    "附件/图片/Pasted image 20220210164546.png",
+    "附件/图片/Pasted image 20230214232633.png",
+    "附件/图片/v2-7bb5a95f23e77ea13ef6cf2167cf40db_r.jpeg",
+    "附件/图片/Pasted image 20230131204041.png",
+    "附件/图片/IMG_9138991FF26B-1.jpeg",
+    "附件/图片/image_1.png",
+    "附件/图片/截屏2023-02-07 23.58.41.png",
+    "3_Done.文章",
+    "未命名.canvas",
+    "未命名 1.canvas",
+    "未命名 3.canvas",
+    "未命名 2.canvas"
   ]
 }

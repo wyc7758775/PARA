@@ -1,9 +1,11 @@
 {
-  "baseFontSize": 15,
+  "baseFontSize": 17,
   "translucency": false,
-  "cssTheme": "Atom",
-  "theme": "obsidian",
-  "accentColor": "",
-  "nativeMenus": true,
-  "textFontFamily": "方正兰亭准黑简体,OPPOSans B"
+  "cssTheme": "Minimal",
+  "theme": "moonstone",
+  "accentColor": "#4eef86",
+  "nativeMenus": false,
+  "textFontFamily": "",
+  "monospaceFontFamily": "SauceCodePro Nerd Font Mono",
+  "showViewHeader": false
 }
