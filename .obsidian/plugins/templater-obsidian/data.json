@@ -1,6 +1,6 @@
 {
   "command_timeout": 15,
-  "templates_folder": "wyc-config/tp.templates",
+  "templates_folder": "wyc-config/Template",
   "templates_pairs": [
     [
       "",
@@ -19,12 +19,21 @@
       "template": ""
     }
   ],
+  "enable_file_templates": false,
+  "file_templates": [
+    {
+      "regex": ".*",
+      "template": ""
+    }
+  ],
   "syntax_highlighting": true,
+  "syntax_highlighting_mobile": false,
   "enabled_templates_hotkeys": [
     "wyc-config/tp.templates/tp.Indox.md",
     "wyc-config/tp.templates/tp.Daily.md",
     "wyc-config/tp.templates/tp.CurrentTime.md"
   ],
   "startup_templates": [],
+  "intellisense_render": 1,
   "enable_ribbon_icon": true
 }

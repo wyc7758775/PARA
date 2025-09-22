@@ -17,7 +17,7 @@
   "autoPairBrackets": true,
   "attachmentFolderPath": "附件/图片",
   "newFileLocation": "folder",
-  "newFileFolderPath": "Loading.Task",
+  "newFileFolderPath": "1. 临时存放",
   "communityPluginSortOrder": "download",
   "pdfExportSettings": {
     "pageSize": "Letter",
@@ -27,5 +27,6 @@
   },
   "communityThemeSortOrder": "download",
   "livePreview": false,
-  "showInlineTitle": false
+  "showInlineTitle": false,
+  "showIndentGuide": true
 }

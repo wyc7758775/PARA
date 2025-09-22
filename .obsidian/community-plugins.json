@@ -2,12 +2,16 @@
   "cm-editor-syntax-highlight-obsidian",
   "calendar",
   "obsidian-mind-map",
-  "obsidian-charts",
   "nldates-obsidian",
-  "obsidian-activity-history",
   "obsidian-excalidraw-plugin",
   "dataview",
   "templater-obsidian",
-  "obsidian-kanban",
-  "obsidian-icon-folder"
+  "obsidian42-strange-new-worlds",
+  "mousewheel-image-zoom",
+  "floating-toc",
+  "obsidian-image-auto-upload-plugin",
+  "obsidian-icon-folder",
+  "sample-plugin",
+  "hot-reload",
+  "mcp-chat-yoran"
 ]

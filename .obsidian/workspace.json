@@ -1,23 +1,23 @@
 {
   "main": {
-    "id": "ca24f1425857df5b",
+    "id": "5324373015726ba8",
     "type": "split",
     "children": [
       {
-        "id": "4ec78f5e1299761f",
+        "id": "ceb67d421edc665a",
         "type": "tabs",
         "children": [
           {
-            "id": "d7a3aef79aa0f8ea",
+            "id": "74bad78e87ece0f2",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "bases",
               "state": {
-                "file": "所有文章.md",
-                "mode": "preview",
-                "backlinks": true,
-                "source": true
-              }
+                "file": "0. Home/Slow-burn.base",
+                "viewName": "架构师"
+              },
+              "icon": "lucide-table",
+              "title": "Slow-burn"
             }
           }
         ]
@@ -39,8 +39,11 @@
             "state": {
               "type": "file-explorer",
               "state": {
-                "sortOrder": "alphabetical"
-              }
+                "sortOrder": "byCreatedTime",
+                "autoReveal": true
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
             }
           },
           {
@@ -49,36 +52,47 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "tag:#有什么趣事",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical"
-              }
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
             }
           },
           {
-            "id": "142fcf17fe478b6a",
-            "type": "leaf",
-            "state": {
-              "type": "starred",
-              "state": {}
-            }
-          },
-          {
-            "id": "c5ebb7dbd13aa222",
+            "id": "52bbdffe9c99784f",
             "type": "leaf",
             "state": {
               "type": "bookmarks",
-              "state": {}
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          },
+          {
+            "id": "f32b307f841a91a0",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
             }
           }
         ]
       }
     ],
     "direction": "horizontal",
-    "width": 267.5
+    "width": 289.5
   },
   "right": {
     "id": "08c8bc084c33ef9c",
@@ -87,33 +101,17 @@
       {
         "id": "9f23b943ca6db615",
         "type": "tabs",
-        "dimension": 50,
         "children": [
           {
-            "id": "5eb79656c3711270",
+            "id": "10dca5d7ee07d092",
             "type": "leaf",
             "state": {
-              "type": "outline",
+              "type": "file-properties",
               "state": {
-                "file": "所有文章.md"
-              }
-            }
-          },
-          {
-            "id": "4f0975a23b9f6529",
-            "type": "leaf",
-            "state": {
-              "type": "backlink",
-              "state": {
-                "file": "所有文章.md",
-                "collapseAll": false,
-                "extraContext": false,
-                "sortOrder": "alphabetical",
-                "showSearch": false,
-                "searchQuery": "",
-                "backlinkCollapsed": false,
-                "unlinkedCollapsed": true
-              }
+                "file": "1. 临时存放/VitePress.md"
+              },
+              "icon": "lucide-info",
+              "title": "VitePress的笔记属性"
             }
           },
           {
@@ -122,20 +120,11 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "所有文章.md",
                 "linksCollapsed": false,
-                "unlinkedCollapsed": true
-              }
-            }
-          },
-          {
-            "id": "10dca5d7ee07d092",
-            "type": "leaf",
-            "state": {
-              "type": "file-properties",
-              "state": {
-                "file": "所有文章.md"
-              }
+                "unlinkedCollapsed": false
+              },
+              "icon": "links-going-out",
+              "title": "出链"
             }
           },
           {
@@ -144,98 +133,116 @@
             "state": {
               "type": "all-properties",
               "state": {
-                "sortOrder": "frequency"
-              }
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
             }
-          }
-        ]
-      },
-      {
-        "id": "a9349e9f62438f59",
-        "type": "tabs",
-        "dimension": 50,
-        "children": [
+          },
           {
             "id": "204038534bc3f554",
             "type": "leaf",
             "state": {
               "type": "calendar",
-              "state": {}
+              "state": {},
+              "icon": "calendar-with-checkmark",
+              "title": "Calendar"
             }
           },
           {
-            "id": "4e4a44c8544121eb",
+            "id": "c2f549d1d31e51e0",
             "type": "leaf",
             "state": {
-              "type": "tag",
-              "state": {
-                "sortOrder": "frequency",
-                "useHierarchy": true
-              }
+              "type": "Strange New Worlds",
+              "state": {},
+              "icon": "file-digit",
+              "title": "Strange New Worlds"
+            }
+          },
+          {
+            "id": "f6fbfea22100c655",
+            "type": "leaf",
+            "state": {
+              "type": "yoran-sidebar-view",
+              "state": {},
+              "icon": "message-circle",
+              "title": "Yoran Chat"
             }
           }
-        ]
+        ],
+        "currentTab": 4
       }
     ],
     "direction": "horizontal",
-    "width": 266.5,
+    "width": 678.5,
     "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
+      "bases:创建新数据库": false,
       "daily-notes:打开/创建今天的日记": false,
-      "obsidian-excalidraw-plugin:新建绘图文件": false,
       "canvas:新建白板": false,
-      "switcher:打开快速切换": true,
+      "switcher:打开快速切换": false,
       "graph:查看关系图谱": false,
-      "command-palette:打开命令面板": true,
+      "command-palette:打开命令面板": false,
       "random-note:开始漫游笔记": false,
-      "workspaces:管理工作区布局": true,
-      "templates:插入模板": true,
-      "templater-obsidian:Templater": false
+      "workspaces:管理工作区布局": false,
+      "templates:插入模板": false,
+      "templater-obsidian:Templater": false,
+      "obsidian-excalidraw-plugin:新建绘图文件": false
     }
   },
-  "active": "7fb3c87c360c42f7",
+  "active": "74bad78e87ece0f2",
   "lastOpenFiles": [
-    "0_临时存放/2023年行动纲领.md",
-    "1_Loading.Task/组件库-项目启动.md",
-    "0_临时存放/LeetCode刷题有感.md",
-    "3_Done.文章/generator和iterator.md",
-    "3_Done.文章/parseInt.md",
-    "0_临时存放/webpack4.0+.md",
-    "0_临时存放/业务组件库设计方案.md",
-    "0_临时存放/转义符.md",
-    "0_临时存放/早睡习惯.md",
-    "0_临时存放/知乎.md",
-    "0_临时存放/网络面试题.md",
-    "附件/Excalidraw/Flag进度条.excalidraw.md",
-    "附件/图片/732ABCB6-1B37-40DD-81DD-D2E381F858FD_1_102_o.jpeg",
-    "附件/图片/48CF322B-5FE1-436C-B1A7-6C6957A8146D_1_105_c.jpeg",
-    "3_Done.文章/Vue2实现带阻尼效果的下拉刷新功能.md",
-    "0_每日存放/雪中悍刀行.md",
-    "3_Done.文章/立即执行函数.md",
-    "Day Planners/2022-01-06_周四.md",
-    "0_每日存放/未命名.md",
-    "1_Loading.Task/技术写作指南感悟.md",
-    "0_临时存放/手写deepClone.md",
-    "3_Done.文章/将exel文件内容写入js中.md",
-    "3_Done.文章/再次理解闭包.md",
-    "0_临时存放/个人简历.md",
-    "0_临时存放/Mermaid简单使用教程.md",
-    "所有文章.md",
-    "Day Planners/2023-10-15_周日.md",
-    "附件/Excalidraw/Drawing 2023-10-15 17.56.51.excalidraw.md",
-    "附件/图片/image.png",
-    "附件",
-    "附件/图片",
-    "附件/图片/Pasted image 20220210164546.png",
-    "附件/图片/Pasted image 20230214232633.png",
-    "附件/图片/v2-7bb5a95f23e77ea13ef6cf2167cf40db_r.jpeg",
-    "附件/图片/Pasted image 20230131204041.png",
+    "1. 临时存放/将github作为自己博客网站的释放工具.md",
+    "0. Home/Slow-burn.base",
+    "2. Web 前端库/构建工具/webpack4.0+.md",
+    "0. Home/Slow-burn.md",
+    "0. Home/Sprint.md",
+    "2. Web 前端库/软件工程/Agile.md",
+    "2. Web 前端库/Vue/内置指令.md",
+    "1. 临时存放/OPPO 的一款手机是如何成型的.md",
+    "1. 临时存放/2022-01-06.md",
     "附件/图片/IMG_9138991FF26B-1.jpeg",
-    "附件/图片/image_1.png",
-    "附件/图片/截屏2023-02-07 23.58.41.png",
-    "3_Done.文章",
+    "1. 临时存放/Obsidian 主题.md",
+    "1. 临时存放/入职-自我介绍.md",
+    "附件/图片/48CF322B-5FE1-436C-B1A7-6C6957A8146D_1_105_c.jpeg",
+    "2. Web 前端库/最佳实践/《重构》导读.md",
+    "1. 临时存放/后序遍历.md",
+    "2. Web 前端库/JavaScript Core/JavaScript中运算符优先级.md",
+    "2. Web 前端库/JavaScript Core/运算符的优先级.md",
+    "2. Web 前端库/软件工程/KISS.md",
+    "2. Web 前端库/最佳实践/组件库-项目立项.md",
+    "2. Web 前端库/JavaScript Core/Promise.md",
+    "1. 临时存放/nodeJS.md",
+    "2. Web 前端库/Vue/响应式 API - 基础.md",
+    "1. 临时存放/Untitled.md",
+    "附件/图片/732ABCB6-1B37-40DD-81DD-D2E381F858FD_1_102_o.jpeg",
+    "1. 临时存放/未命名.md",
+    "1. 临时存放/骨架屏封装方案.md",
+    "1. 临时存放/VitePress.md",
+    "附件/图片/2025前端面试题精选(1) 1.pdf",
+    "pixel-banner-images/an-ancient-underwater-library-tucked-away-in-a-.png",
+    "1. 临时存放/双工通道.md",
+    "1. 临时存放/sse协议.md",
+    "1. 临时存放/stdio通信方式.md",
+    "2. Web 前端库/AI",
+    "附件/图片/下右箭头.svg",
+    "附件/图片/Pasted Image 20250830192405_507.png",
+    "附件/图片/Pasted Image 20250830192350_437.png",
+    "0. Home/测试.base",
+    "附件/图片/Pasted Image 20250826205329_292.png",
+    "附件/图片/Pasted Image 20250826171820_612.png",
+    "附件/图片/Pasted Image 20250825171238_553.png",
+    "附件/图片/network-topology-icons.excalidrawlib",
+    "附件/图片/2025前端面试题精选(1).pdf",
+    "3. 人生软技能/未命名.base",
+    "3. 人生软技能/未命名",
+    "0. Home",
+    "pixel-banner-images",
+    "1_Loading.Task/未命名.canvas",
     "未命名.canvas",
     "未命名 1.canvas",
     "未命名 3.canvas",

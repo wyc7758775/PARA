@@ -1,0 +1,40 @@
+views:
+  - type: table
+    name: 架构师
+    filters:
+      and:
+        - file.folder != "Day Planners"
+        - file.folder != "附件/图片"
+        - file.folder != "附件/Excalidraw"
+        - smallClass.contains("架构师")
+    order:
+      - file.name
+      - file.basename
+      - file.links
+      - file.tags
+      - 是否完成
+      - tags
+      - category
+      - smallClass
+    sort:
+      - property: 是否完成
+        direction: ASC
+  - type: table
+    name: 软技能
+    filters:
+      and:
+        - and:
+            - file.folder != "附件/图片"
+            - file.folder != "Day Planners"
+            - file.folder != "附件/Excalidraw"
+        - or:
+            - smallClass.contains("综合技能")
+            - smallClass.contains("自动化工具")
+            - smallClass.contains("软件工程")
+    order:
+      - file.name
+      - 是否完成
+      - file.links
+      - file.tags
+      - description
+      - file.ctime

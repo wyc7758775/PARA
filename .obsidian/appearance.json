@@ -1,11 +1,14 @@
 {
-  "baseFontSize": 17,
+  "baseFontSize": 16,
   "translucency": false,
-  "cssTheme": "Minimal",
-  "theme": "moonstone",
-  "accentColor": "#4eef86",
+  "cssTheme": "Blue Topaz Yoran",
+  "theme": "obsidian",
+  "accentColor": "",
   "nativeMenus": false,
-  "textFontFamily": "",
-  "monospaceFontFamily": "SauceCodePro Nerd Font Mono",
-  "showViewHeader": false
+  "textFontFamily": "Kannada MN",
+  "monospaceFontFamily": "BlexMono NF",
+  "showViewHeader": false,
+  "showRibbon": false,
+  "interfaceFontFamily": "Fira Code,Apple Braille",
+  "baseFontSizeAction": false
 }

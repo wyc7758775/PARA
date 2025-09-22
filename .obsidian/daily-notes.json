@@ -2,5 +2,5 @@
   "format": "yyyy-MM-DD_ddd",
   "folder": "Day Planners",
   "template": "wyc-config/tp.templates/tp.Daily",
-  "autorun": true
+  "autorun": false
 }

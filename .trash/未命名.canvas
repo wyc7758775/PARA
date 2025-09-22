@@ -1,0 +1,11 @@
+{
+	"nodes":[
+		{"id":"7853978a6eda02a0","type":"group","x":-2060,"y":220,"width":960,"height":460,"label":"JS 基础"},
+		{"id":"d69f5b6d7e77d85c","type":"file","file":"附件/图片/Pasted image 20250419161121.png","x":-720,"y":-200,"width":400,"height":270},
+		{"id":"f2de77a959c627ae","type":"file","file":"3_Done.文章/js让人诟病的这些feature.md","x":-2040,"y":260,"width":400,"height":400},
+		{"id":"b63e23161b8923cd","type":"file","file":"3_Done.文章/垃圾回收机制.md","x":-1620,"y":260,"width":400,"height":400}
+	],
+	"edges":[
+		{"id":"bf815791cccfb04d","fromNode":"b63e23161b8923cd","fromSide":"right","toNode":"d69f5b6d7e77d85c","toSide":"bottom"}
+	]
+}

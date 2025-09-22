@@ -1,0 +1,13 @@
+{
+  "types": {
+    "aliases": "aliases",
+    "cssclasses": "multitext",
+    "tags": "tags",
+    "state": "checkbox",
+    "modificationDate": "datetime",
+    "create Time": "date",
+    "createTime": "date",
+    "category": "multitext",
+    "smallClass": "multitext"
+  }
+}

@@ -1,19 +1,27 @@
 {
   "settings": {
-    "migrated": 3,
+    "migrated": 6,
     "iconPacksPath": ".obsidian/icons",
     "fontSize": 16,
-    "emojiStyle": "none",
+    "emojiStyle": "native",
     "iconColor": null,
     "recentlyUsedIcons": [
-      "LiLayoutTemplate",
-      "LiCalendarMinus",
-      "LiInbox",
-      "LiListChecks",
-      "LiShell"
+      "LiAlarmClockOff",
+      "LiHome",
+      "📇",
+      "LiAlarmPlus",
+      "LiAsteriskSquare"
     ],
     "recentlyUsedIconsSize": 5,
-    "rules": [],
+    "rules": [
+      {
+        "icon": "FabAngellist",
+        "rule": "附件\\/[\\w\\d\\s]+\\.(?:\\w+\\.)*\\w+",
+        "for": "files",
+        "order": 0,
+        "useFilePath": true
+      }
+    ],
     "extraMargin": {
       "top": 0,
       "right": 4,
@@ -21,17 +29,25 @@
       "left": 0
     },
     "iconInTabsEnabled": false,
-    "iconsBackgroundCheckEnabled": false
+    "iconsBackgroundCheckEnabled": false,
+    "iconInTitleEnabled": false,
+    "iconInFrontmatterEnabled": false,
+    "iconsInNotesEnabled": true,
+    "iconIdentifier": ":",
+    "iconInTitlePosition": "above",
+    "iconInFrontmatterFieldName": "icon",
+    "iconColorInFrontmatterFieldName": "iconColor",
+    "iconsInLinksEnabled": true,
+    "lucideIconPackType": "native",
+    "debugMode": false,
+    "useInternalPlugins": false
   },
-  "附件": {
-    "iconName": "FabAppStore",
-    "inheritanceIcon": "FabAngellist"
-  },
-  "所有文章.md": "LiFolderKey",
-  "0_临时存放": "LiBox",
-  "1_Loading.Task": "LiShell",
-  "2_Wait.Resource": "LiListChecks",
-  "3_Done.文章": "LiInbox",
   "Day Planners": "LiCalendarMinus",
-  "wyc-config": "LiLayoutTemplate"
+  "wyc-config": "LiLayoutTemplate",
+  "附件": "FabAppStore",
+  "2025 面试准备方案": "LiAlarmPlus",
+  "1. 临时存放": "LiBox",
+  "2. Web 前端库": "LiAsteriskSquare",
+  "3. 人生软技能": "LiShell",
+  "0. Home": "LiHome"
 }
